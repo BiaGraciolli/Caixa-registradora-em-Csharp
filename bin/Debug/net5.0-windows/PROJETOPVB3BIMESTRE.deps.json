@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "PROJETOPVB3BIMESTRE/1.0.0": {
+        "runtime": {
+          "PROJETOPVB3BIMESTRE.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PROJETOPVB3BIMESTRE/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
